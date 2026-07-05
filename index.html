@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SYSTEM WITNESS™ — Observe. Detect. Recover.</title>
+<meta name="description" content="Autonomous System Freeze Detection & Recovery Monitor — enterprise-grade freeze detection, evidence collection, and automated recovery." />
+<meta name="theme-color" content="#07111F" />
+<meta name="color-scheme" content="dark" />
+
+<!-- Favicon (inline SVG, no extra network request / no 404) -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+<!-- Fonts: preconnect + font-display:swap keeps text visible during load -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<!--
+  The Live Monitoring Dashboard is fully React-driven (Framer Motion +
+  hand-rolled SVG sparklines/rings in src/components/Dashboard.tsx) and is
+  code-split via React.lazy, so no charting library or extra script tag is
+  needed here at all.
+-->
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

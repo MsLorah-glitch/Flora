@@ -1,0 +1,1 @@
+"""SYSTEM WITNESS™ FastAPI backend."""

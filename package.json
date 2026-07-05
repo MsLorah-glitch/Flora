@@ -1,0 +1,38 @@
+{
+  "name": "system-witness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SYSTEM WITNESS™ — Autonomous System Freeze Detection & Recovery Monitor",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:backend": "sh -c 'cd Backend && .venv/bin/python run.py'",
+    "dev:full": "bash scripts/dev-full.sh",
+    "dev:netlify": "netlify dev",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "framer-motion": "^11.11.17",
+    "better-sqlite3": "^11.3.0",
+    "nodemailer": "^6.9.15"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.8.2",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^20.14.2",
+    "@types/nodemailer": "^6.4.16",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "netlify-cli": "^17.36.3",
+    "typescript": "^5.5.2",
+    "vite": "^5.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
